@@ -1,0 +1,8 @@
+Fonts are loaded from Google Fonts via <link> tags in index.html
+(Aref Ruqaa + Amiri + Tajawal for Arabic, Playfair Display + Cormorant
+Garamond for the English/Latin accents). No local font files are needed
+as long as the site is viewed with an internet connection.
+
+If you need a fully offline version (no CDN calls at all), download the
+.woff2 files for these families from https://fonts.google.com and place
+them here, then add matching @font-face rules at the top of style.css.

@@ -1,0 +1,14 @@
+This folder is where the background piano track belongs.
+
+Because of licensing, I can't generate or download copyrighted music for you.
+To finish the site:
+
+1. Get a romantic piano instrumental you have the rights to use
+   (royalty-free libraries like Pixabay Music, Uppbeat, or Epidemic Sound
+   all have good "romantic wedding piano" tracks).
+2. Rename the file to:  romantic-piano.mp3
+3. Drop it into this folder: assets/music/romantic-piano.mp3
+
+The site is already fully wired for it — script.js calls bgMusic.play()
+the moment the envelope is opened, and the mute button in the top corner
+toggles it on/off. Nothing else needs to change.
